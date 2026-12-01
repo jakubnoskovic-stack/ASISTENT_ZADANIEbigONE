@@ -30,7 +30,7 @@ class filmoteka
 
    public void Vypis_Filmy()
    {
-       for (int i = 0; i <= Zoznam_Filmov.Count; i++)
+       for (int i = 0; i < Zoznam_Filmov.Count; i++)
        {
            Zoznam_Filmov[i].Vypis_Film();
        }
@@ -38,7 +38,7 @@ class filmoteka
   
    public void vypis_Nepozrete_Filmy()
    {
-       for (int i = 0; i <= Zoznam_Filmov.Count; i++)
+       for (int i = 0; i < Zoznam_Filmov.Count; i++)
        {
            if (!Zoznam_Filmov[i].Pozrety)
            {
@@ -51,7 +51,7 @@ class filmoteka
    public void Vypis_Zvysnu_Minutaz()
    {
        int zvysna_Minutaz=0;
-       for (int i = 0; i <= Zoznam_Filmov.Count; i++)
+       for (int i = 0; i < Zoznam_Filmov.Count; i++)
        {
            zvysna_Minutaz = zvysna_Minutaz + Zoznam_Filmov[i].Minutaz_filmu;
        }
